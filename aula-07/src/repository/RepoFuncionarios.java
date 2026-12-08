@@ -21,7 +21,7 @@ public class RepoFuncionarios {
 
     // UPDATE
     public void editar(Funcionario funcionarioNovo){
-
+        
     }
 
     // SELECT
